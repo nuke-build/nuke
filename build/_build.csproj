@@ -12,6 +12,8 @@
     <NukeTelemetryVersion>1</NukeTelemetryVersion>
     <ManagePackageVersionsCentrally>false</ManagePackageVersionsCentrally>
     <IsPackable>false</IsPackable>
+    <!-- https://github.com/microsoft/MSBuildLocator/blob/main/docs/diagnostics/MSBL001.md -->
+    <DisableMSBuildAssemblyCopyCheck>true</DisableMSBuildAssemblyCopyCheck>
   </PropertyGroup>
 
   <!-- Test properties for MSBuild integration -->

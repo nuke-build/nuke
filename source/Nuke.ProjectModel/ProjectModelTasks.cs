@@ -69,7 +69,7 @@ public static class ProjectModelTasks
             }
             catch (Exception)
             {
-                Log.Warning($"Attempting second-chance registration of MSBuild after {nameof(MSBuildLocator.RegisterDefaults)} failed");
+                Log.Debug($"Attempting second-chance registration of MSBuild after {nameof(MSBuildLocator.RegisterDefaults)} failed");
                 RegisterMSBuildFromDotNet();
             }
 
